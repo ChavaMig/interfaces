@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@pelis.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "editor@pelis.com",
+      "password": "editor123",
+      "role": "editor"
+    },
+    {
+      "id": 3,
+      "email": "user@pelis.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "email": "hola@pelis.com",
+      "password": "hola1234",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "email": "prueba@gmail.com",
+      "password": "prueba123",
+      "role": "user"
+    },
+    {
+      "id": 6,
+      "email": "pr@gmail.com",
+      "password": "pr1234",
+      "role": "admin"
+    }
+    
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "El Padrino",
+      "genre": "Drama",
+      "year": 1972,
+      "director": "Francis Ford Coppola",
+      "duration": 175,
+      "rating": 9.2,
+      "poster": "https://image.tmdb.org/t/p/w500/I1fkNd5CeJGv56mhrTDoOeMc2r.jpg",
+      "description": "La historia de la familia Corleone, una de las mas poderosas de la mafia en Nueva York."
+    },
+    {
+      "id": 2,
+      "title": "Pulp Fiction",
+      "genre": "Thriller",
+      "year": 1994,
+      "director": "Quentin Tarantino",
+      "duration": 154,
+      "rating": 8.9,
+      "poster": "https://image.tmdb.org/t/p/w500/dRZpdpKLgN9nk57zggJCs1TjJb4.jpg",
+      "description": "Varias historias criminales entrelazadas en Los Angeles."
+    },
+    {
+      "id": 3,
+      "title": "El Señor de los Anillos: La Comunidad del Anillo",
+      "genre": "Fantasia",
+      "year": 2001,
+      "director": "Peter Jackson",
+      "duration": 178,
+      "rating": 8.8,
+      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "description": "Un hobbit emprende un viaje epico para destruir un anillo de poder."
+    },
+    {
+      "id": 4,
+      "title": "Inception",
+      "genre": "Ciencia Ficcion",
+      "year": 2010,
+      "director": "Christopher Nolan",
+      "duration": 148,
+      "rating": 8.8,
+      "poster": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "description": "Un ladron especializado en robar secretos del subconsciente durante el sueño."
+    },
+    {
+      "id": 5,
+      "title": "Forrest Gump",
+      "genre": "Drama",
+      "year": 1994,
+      "director": "Robert Zemeckis",
+      "duration": 142,
+      "rating": 8.8,
+      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+      "description": "La vida extraordinaria de un hombre sencillo que presencia eventos historicos clave."
+    },
+    {
+      "id": 6,
+      "title": "Matrix",
+      "genre": "Ciencia Ficcion",
+      "year": 1999,
+      "director": "Lana y Lilly Wachowski",
+      "duration": 136,
+      "rating": 8.7,
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "description": "Un hacker descubre que la realidad es una simulacion creada por maquinas."
+    },
+    {
+      "id": 7,
+      "title": "El Resplandor",
+      "genre": "Terror",
+      "year": 1980,
+      "director": "Stanley Kubrick",
+      "duration": 146,
+      "rating": 8.4,
+      "poster": "https://image.tmdb.org/t/p/w500/nRj5511mZdTl4saWEPoj9QroTIu.jpg",
+      "description": "Una familia se aisla en un hotel vacio donde fuerzas sobrenaturales acechan."
+    },
+    {
+      "id": 8,
+      "title": "Gladiator",
+      "genre": "Accion",
+      "year": 2000,
+      "director": "Ridley Scott",
+      "duration": 155,
+      "rating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+      "description": "Un general romano es traicionado y convertido en gladiador para vengarse."
+    },
+    {
+      "id": 9,
+      "title": "Intocable",
+      "genre": "Comedia",
+      "year": 2011,
+      "director": "Olivier Nakache",
+      "duration": 112,
+      "rating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/w500/4mFsNQwbD0F237Tx7gAPotSpBXp.jpg",
+      "description": "La amistad entre un millonario tetraplejico y su cuidador de un barrio marginal."
+    },
+    {
+      "id": 10,
+      "title": "El Viaje de Chihiro",
+      "genre": "Animacion",
+      "year": 2001,
+      "director": "Hayao Miyazaki",
+      "duration": 125,
+      "rating": 8.6,
+      "poster": "https://image.tmdb.org/t/p/w500/dL11DBPcRhWWnJcFXl9A07MrqTI.jpg",
+      "description": "Una niña entra en un mundo magico y debe trabajar para salvar a sus padres."
+    },
+    {
+      "id": 11,
+      "title": "Cadena Perpetua",
+      "genre": "Drama",
+      "year": 1994,
+      "director": "Frank Darabont",
+      "duration": 142,
+      "rating": 9.3,
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+      "description": "Un banquero es encarcelado injustamente y planea su escape durante decadas."
+    },
+    {
+      "id": 12,
+      "title": "Parasitos",
+      "genre": "Thriller",
+      "year": 2019,
+      "director": "Bong Joon-ho",
+      "duration": 132,
+      "rating": 8.5,
+      "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "description": "Una familia pobre se infiltra en la vida de una familia adinerada con resultados inesperados."
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Drama" },
+    { "id": 2, "name": "Thriller" },
+    { "id": 3, "name": "Comedia" },
+    { "id": 4, "name": "Ciencia Ficcion" },
+    { "id": 5, "name": "Terror" },
+    { "id": 6, "name": "Accion" },
+    { "id": 7, "name": "Fantasia" },
+    { "id": 8, "name": "Animacion" }
+  ]
+}
